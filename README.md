@@ -1,71 +1,77 @@
-# Pavan D. | Software Engineer in Progress 👨‍💻
+# 👋 Hey, I'm Pavan!
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0D1117,50:161B22,100:1F6FEB&text=PAVAN&fontColor=58A6FF&fontSize=70&fontAlignY=50&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=200\&color=0:0D1117,50:161B22,100:1F6FEB\&text=PAVAN\&fontColor=58A6FF\&fontSize=70\&fontAlignY=50\&animation=fadeIn)" width="100%" /> \</p>
+
+\<p align="center">   \<b>Computer Science Undergraduate | Backend Developer | ML Enthusiast\</b> \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=190&section=header&text=PAVAN&fontSize=65&fontColor=58A6FF&fontAlignY=42&desc=BUILDING%20SOFTWARE%20THAT%20SOLVES%20REAL%20PROBLEMS&descSize=13&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=190\&section=header\&text=PAVAN\&fontSize=65\&fontColor=58A6FF\&fontAlignY=42\&desc=BUILDING%20SOFTWARE%20THAT%20SOLVES%20REAL%20PROBLEMS\&descSize=13\&descAlignY=68\&animation=fadeIn)" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/pavand2006](https://github.com/pavand2006)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/pavan-d-231bb230a](https://www.linkedin.com/in/pavan-d-231bb230a)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<b>Computer Science Engineering Student · Backend Developer · ML Enthusiast\</b>
+&#x20; \<a href="[https://github.com/pavand2006](https://github.com/pavand2006)">GitHub\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/pavan-d-231bb230a](https://www.linkedin.com/in/pavan-d-231bb230a)">LinkedIn\</a>
 \</p>
 
 ---
 
-### `01` / WHO AM I?
+## 🚀 01. About Me
 
-I'm Pavan, a Computer Science Engineering student at **SRM Institute of Science and Technology**.
+I'm Pavan, a Computer Science Engineering undergraduate at **SRM Institute of Science and Technology**.
 
-I enjoy engineering applications that go beyond the basics — from designing backend architectures and secure APIs to experimenting with machine learning and deploying full-stack applications.
+I enjoy building software that solves real-world problems, with a particular interest in backend engineering, machine learning, and cloud technologies.
 
-**What drives me:**
+My interests include:
 
-- Backend engineering and scalable application architecture.
-- Building secure, reliable REST APIs.
-- Machine learning and intelligent systems.
-- Databases, cloud infrastructure and DevOps.
-- Turning practical ideas into working software.
+- Designing scalable backend systems and REST APIs.
+- Developing secure, production-oriented applications.
+- Exploring machine learning and intelligent systems.
+- Understanding system design, databases, and cloud infrastructure.
+- Turning ideas into functional products.
 
-I prefer learning by building real projects, solving engineering problems, and understanding what's happening under the hood.
+I believe in learning by building, experimenting, debugging, and continuously improving.
+
+```java
+public class Developer {
+
+    String name = "Pavan";
+    String primaryLanguage = "Java";
+
+    String[] interests = {
+        "Backend Engineering",
+        "System Design",
+        "Machine Learning",
+        "Cloud & DevOps"
+    };
+
+    public static void main(String[] args) {
+        System.out.println("Always building. Always learning.");
+    }
+}
+```
 
 ---
 
-### `02` / TECHNOLOGIES I WORK WITH
+## 🛠️ 02. Tech Stack
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark](https://skillicons.dev/icons?i=java,python,c,cpp,js\&theme=dark)" />
-\</p>
+
+
+
+\
+
 
 **Backend & Frameworks**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,fastapi,flask,nodejs&theme=dark](https://skillicons.dev/icons?i=spring,fastapi,flask,nodejs\&theme=dark)" />
-\</p>
 
-**Frontend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" />
-\</p>
+\
+
 
 **Databases**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,sqlite\&theme=dark)" />
-\</p>
+
+\
+
 
 **Machine Learning & Data**
-
-
 
 
 
@@ -74,114 +80,101 @@ I prefer learning by building real projects, solving engineering problems, and u
 
 **Tools & Infrastructure**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,githubactions,linux&theme=dark](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux\&theme=dark)" />
-\</p>
+
+
+\
+
 
 ---
 
-### `03` / SELECTED ENGINEERING PROJECTS
+## 💻 03. Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### ⚙️ Cloud Predictive Maintenance System
 
-\<h3>⚙️ Cloud Predictive Maintenance System\</h3>
+**Machine Learning | Backend Engineering | Cloud**
 
-**Machine Learning · Backend · Cloud**
+An ML-powered predictive maintenance platform designed to identify potential machine failures and estimate remaining useful life.
 
-A multi-tenant predictive maintenance platform designed to identify machine failure risks, estimate remaining useful life, and explain model predictions.
+- Developed REST APIs using FastAPI.
+- Built ML pipelines using XGBoost and Scikit-learn.
+- Worked with NASA C-MAPSS and AI4I datasets.
+- Implemented leakage-aware model evaluation.
+- Developed automated tests and deployment workflows.
 
-- FastAPI backend and REST APIs.
-- NASA C-MAPSS and AI4I datasets.
-- XGBoost, LightGBM and Isolation Forest.
-- SHAP-based model explainability.
-- PostgreSQL, Docker and cloud deployment.
-- Automated testing and model evaluation.
+**Stack:** Python · FastAPI · XGBoost · Scikit-learn · Pandas · Docker
 
-**100/100 automated tests passing** in the documented project verification.
 
-\<a href="[https://github.com/pavand2006/CPMS](https://github.com/pavand2006/CPMS)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://cpms-jy83.onrender.com](https://cpms-jy83.onrender.com)">
-&#x20; \<img src="[https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge\&logo=render\&logoColor=white)" />
-\</a>
 
-\</td>
-\<td width="50%" valign="top">
+### 💸 FairShare — Expense Sharing Platform
 
-\<h3>💸 FairShare\</h3>
+**Full-Stack Development | Java | Backend Engineering**
 
-**Full-Stack Development · Java**
+A full-stack application that helps groups track shared expenses, calculate balances, and simplify repayments.
 
-A full-stack expense-sharing platform that helps groups manage expenses, calculate individual balances and simplify repayments.
+- Implemented authentication and role-based access.
+- Built group and expense management workflows.
+- Developed equal and custom expense splitting.
+- Implemented debt simplification algorithms.
+- Added settlement tracking and database migrations.
+- Developed integration tests.
 
-- Secure registration and authentication.
-- Google OAuth integration.
-- Group creation and member management.
-- Equal and custom expense splitting.
-- Smart debt simplification algorithms.
-- Settlement tracking and persistent storage.
-- Database migrations and automated tests.
+**Stack:** Java · Spring Boot · Spring Security · Thymeleaf · H2 · Flyway
 
-Built with a focus on security, financial calculation accuracy and reliable backend workflows.
 
-\<a href="[https://github.com/pavand2006/FairShare](https://github.com/pavand2006/FairShare)">   \<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://fairshare-v11.onrender.com](https://fairshare-v11.onrender.com)">   \<img src="[https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge\&logo=render\&logoColor=white)" /> \</a>
-
-\</td> \</tr> \</table>
 
 ---
 
-### `04` / OTHER PROJECTS & EXPLORATIONS
+## 🌱 04. Other Projects
 
-| Project                                                          | What it explores                          |
+| Project                                                          | Description                               |
 | :--------------------------------------------------------------- | :---------------------------------------- |
 | [CrowdSense](https://github.com/pavand2006/CrowdSense)           | Campus crowd monitoring and visualization |
-| [SkillConnect](https://github.com/pavand2006/SkillConnect)       | Community-based skill exchange platform   |
+| [SkillConnect](https://github.com/pavand2006/SkillConnect)       | Community-driven skill exchange platform  |
 | [BlockMind-Front](https://github.com/pavand2006/BlockMind-Front) | Frontend development                      |
-| [solidity-](https://github.com/pavand2006/solidity-)             | Smart contracts and Solidity fundamentals |
+| [Solidity](https://github.com/pavand2006/solidity-)              | Smart contract development fundamentals   |
 
 ---
 
-### `05` / GITHUB ACTIVITY
+## 📊 05. GitHub Activity
 
 \<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=pavand2006&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=pavand2006\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pavand2006&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=pavand2006\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=pavand2006&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=pavand2006\&show_icons=true\&theme=github_dark\&hide_border=true)" width="49%" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pavand2006&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pavand2006\&layout=compact\&theme=github_dark\&hide_border=true)" width="49%" />
 \</p>
 
 \<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=pavand2006&bg_color=0D1117&color=58A6FF&line=238636&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=pavand2006\&bg_color=0D1117\&color=58A6FF\&line=238636\&point=FFFFFF\&area=true\&hide_border=true)" />
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=pavand2006&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=pavand2006\&theme=github-compact\&hide_border=true)" width="100%" />
 \</p>
 
 ---
 
-### `06` / WHAT'S NEXT?
+## 🎯 06. Currently Exploring
 
-- Deepening my understanding of Data Structures and Algorithms.
-- Exploring system design and distributed backend systems.
-- Building more production-oriented applications.
-- Learning cloud infrastructure and deployment practices.
-- Exploring the intersection of machine learning and real-world engineering.
+- Data Structures and Algorithms using Java.
+- Backend architecture and system design.
+- Distributed systems and scalable applications.
+- Cloud infrastructure and DevOps.
+- Machine learning applications in real-world engineering.
 
 ---
 
-### `07` / LET'S CONNECT
+## 🤝 07. Let's Connect
+
+I'm always open to interesting engineering problems, collaborative projects, and opportunities to learn.
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/pavand2006](https://github.com/pavand2006)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge\&logo=github)" />
 &#x20; \</a>
 &#x20; \<a href="[https://www.linkedin.com/in/pavan-d-231bb230a](https://www.linkedin.com/in/pavan-d-231bb230a)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 &#x20; \</a>
 \</p>
 
 \<p align="center">
-&#x20; \<i>Curiosity builds knowledge. Consistency builds engineers.\</i>
+&#x20; \<i>"Curiosity builds knowledge. Consistency builds engineers."\</i>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=65\&section=footer)" width="100%" />
+&#x20; ⭐ Thanks for visiting my profile!
 \</p>
