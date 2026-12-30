@@ -1,247 +1,148 @@
-# `> INITIALIZING PAVAN...`
+![Pavan — Engineering Beyond Limits](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B12,45:35151D,75:7C2630,100:101820&text=PAVAN&fontSize=72&fontColor=E8EDF2&fontAlignY=42&desc=ENGINEERING%20BEYOND%20LIMITS&descSize=15&descAlignY=63&animation=fadeIn)
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050816,45:0B1F3A,100:00D4FF&text=PAVAN&fontColor=FFFFFF&fontSize=78&fontAlignY=48&animation=fadeIn&stroke=00D4FF&strokeWidth=1)
+# PAVAN D.
+### Computer Science Undergraduate · Backend Engineering · Machine Learning
 
-### COMPUTER SCIENCE UNDERGRADUATE · BACKEND ENGINEER · ML ENTHUSIAST
-
-[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF)](https://github.com/pavand2006)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF)](https://www.linkedin.com/in/pavan-d-231bb230a)
-
-```text
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│   OPERATOR       : PAVAN D                              │
-│   EDUCATION      : COMPUTER SCIENCE ENGINEERING         │
-│   INSTITUTION    : SRM INSTITUTE OF SCIENCE & TECHNOLOGY │
-│   PRIMARY STACK  : JAVA / SPRING BOOT                   │
-│   SECONDARY      : PYTHON / MACHINE LEARNING            │
-│   SPECIALIZATION : BACKEND & SYSTEM ENGINEERING         │
-│   CURRENT STATUS : BUILDING / LEARNING / ENGINEERING    │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
-```
+[![GitHub](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavand2006)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-101820?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/pavan-d-231bb230a)
 
 ---
 
-## `01. ABOUT ME`
+## `01 // PERSONNEL FILE`
 
-I'm Pavan, a Computer Science Engineering undergraduate at **SRM Institute of Science and Technology**.
+| FIELD | INFORMATION |
+|:---|:---|
+| **Name** | Pavan D. |
+| **Education** | Computer Science Engineering |
+| **Institution** | SRM Institute of Science and Technology |
+| **Primary Language** | Java |
+| **Engineering Focus** | Backend & Full-Stack Development |
+| **Secondary Focus** | Machine Learning & Cloud Technologies |
+| **Current Objective** | Building reliable, production-oriented software |
 
-I enjoy building software that solves real-world problems and exploring the engineering principles behind reliable, scalable applications.
+I'm a Computer Science Engineering undergraduate interested in engineering systems that solve practical problems.
 
-My interests lie at the intersection of:
+My interests revolve around backend architecture, API development, databases, machine learning and cloud infrastructure.
 
-- Backend engineering and scalable REST APIs.
-- System design and distributed architecture.
-- Machine learning and intelligent systems.
-- Database engineering and cloud infrastructure.
-- Software security, testing and DevOps.
+I prefer learning through implementation: designing systems, writing code, testing assumptions, debugging failures and improving the final product.
 
-I prefer learning through building real applications, solving engineering challenges, debugging complex issues, and understanding what happens under the hood.
-
-```java
-public class Developer {
-
-    private final String name = "Pavan";
-    private final String primaryLanguage = "Java";
-
-    private final String[] interests = {
-        "Backend Engineering",
-        "System Design",
-        "Machine Learning",
-        "Cloud Infrastructure"
-    };
-
-    public static void main(String[] args) {
-        System.out.println(
-            "Always building. Always learning."
-        );
-    }
-}
-```
+> **MISSION STATEMENT:** Understand the system. Engineer the solution. Make it work.
 
 ---
 
-## `02. TECHNOLOGY ARSENAL`
+## `02 // TECHNICAL ARSENAL`
 
-**LANGUAGES**
+**Programming Languages**
 
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-0D1117?style=flat-square&logo=cplusplus&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Java](https://skillicons.dev/icons?i=java,python,c,cpp,js)
 
-**BACKEND & FRAMEWORKS**
+**Backend & Frameworks**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=FFFFFF)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Backend](https://skillicons.dev/icons?i=spring,fastapi,flask,nodejs)
 
-**DATABASES**
+**Frontend Development**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1)
-![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57)
+![Frontend](https://skillicons.dev/icons?i=html,css,js)
 
-**MACHINE LEARNING & DATA**
+**Databases**
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E)
-![XGBoost](https://img.shields.io/badge/XGBoost-0D1117?style=flat-square&logoColor=00D4FF)
-![LightGBM](https://img.shields.io/badge/LightGBM-0D1117?style=flat-square&logoColor=00D4FF)
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=150458)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
 
-**TOOLS & INFRASTRUCTURE**
+**Machine Learning & Data**
 
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF)
+![ML](https://skillicons.dev/icons?i=sklearn,tensorflow)
+
+**Cloud, DevOps & Engineering Tools**
+
+![Tools](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux)
 
 ---
 
-## `03. FEATURED ENGINEERING PROJECTS`
+## `03 // CLASSIFIED PROJECTS`
 
-### `01 / CLOUD PREDICTIVE MAINTENANCE SYSTEM`
+### 01. CLOUD PREDICTIVE MAINTENANCE SYSTEM
 
-**Machine Learning · Backend Engineering · Cloud Infrastructure**
+**CPMS — Intelligent Industrial Maintenance Platform**
 
-An intelligent, multi-tenant predictive maintenance platform designed to analyse industrial equipment data, identify potential machine failures, estimate Remaining Useful Life (RUL), and explain model predictions.
+An ML-powered predictive maintenance platform designed to assess equipment failure risk, estimate remaining useful life and provide explainable predictions.
 
-**KEY ENGINEERING WORK**
+**Engineering contributions**
+- Developed REST APIs using FastAPI.
+- Built machine learning pipelines using XGBoost, LightGBM and Scikit-learn.
+- Worked with NASA C-MAPSS and AI4I 2020 datasets.
+- Implemented leakage-aware training, validation and held-out evaluation.
+- Integrated SHAP-based model explainability.
+- Built multi-tenant fleet management and prediction workflows.
+- Implemented automated testing and containerized deployment.
 
-- Developed REST APIs using FastAPI and SQLAlchemy.
-- Built predictive classification models using XGBoost and LightGBM.
-- Integrated NASA C-MAPSS FD001 and AI4I 2020 datasets.
-- Implemented leakage-aware model training and held-out evaluation.
-- Developed RUL regression and anomaly detection pipelines.
-- Integrated SHAP-based prediction explainability.
-- Implemented organization-level data isolation and secure authentication.
-- Built automated testing and Docker-based deployment workflows.
+**Technology:** Python · FastAPI · PostgreSQL · XGBoost · LightGBM · SHAP · Docker
 
-**VERIFICATION**
-
-- 100/100 automated tests passing.
-- Held-out evaluation for both predictive maintenance datasets.
-- Live portfolio deployment with restricted-access demo.
-
-**TECHNOLOGIES**
-
-`Python` `FastAPI` `XGBoost` `LightGBM` `Scikit-learn` `SHAP` `PostgreSQL` `Docker`
-
-[![Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/pavand2006/CPMS)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0D1117?style=for-the-badge&logo=render&logoColor=00D4FF)](https://cpms-jy83.onrender.com)
+[![Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-35151D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavand2006/CPMS)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-183D36?style=for-the-badge&logo=render&logoColor=white)](https://cpms-jy83.onrender.com)
 
 ---
 
-### `02 / FAIRSHARE — EXPENSE SHARING PLATFORM`
+### 02. FAIRSHARE
 
-**Full-Stack Development · Backend Engineering · Software Security**
+**Collaborative Expense Management & Debt Settlement**
 
-A full-stack expense-sharing platform designed to help groups manage shared expenses, calculate individual balances, and simplify repayments through an intelligent debt-settlement algorithm.
+A full-stack application designed to simplify group expense management, calculate individual balances and minimize settlement transactions.
 
-**KEY ENGINEERING WORK**
+**Engineering contributions**
+- Implemented secure registration, authentication and persistent sessions.
+- Developed group creation, membership and role management.
+- Built equal and custom expense-splitting workflows.
+- Implemented debt simplification and settlement suggestions.
+- Integrated database migrations and persistent storage.
+- Developed integration tests for core application workflows.
 
-- Developed the application using Java 21 and Spring Boot.
-- Implemented secure registration and authentication using Spring Security.
-- Integrated optional Google OAuth 2.0 authentication.
-- Built group creation, invitation and membership management.
-- Implemented equal and custom expense-splitting algorithms.
-- Developed balance calculations and priority-queue-based debt simplification.
-- Implemented settlement recording and transaction safety.
-- Added persistent login, password recovery and security notifications.
-- Integrated PostgreSQL persistence and Flyway database migrations.
-- Built Docker-based deployment and automated integration testing.
+**Technology:** Java · Spring Boot · Spring Security · Thymeleaf · H2 · Flyway · Maven
 
-**VERIFICATION**
-
-- 129 tests reported in the default test suite.
-- 123 tests passed and 6 opt-in PostgreSQL concurrency tests skipped in the default run.
-- PostgreSQL concurrency tests separately verified.
-- Deployed application with persistent database storage.
-
-**TECHNOLOGIES**
-
-`Java 21` `Spring Boot` `Spring Security` `Thymeleaf` `PostgreSQL` `H2` `Flyway` `Docker` `Maven`
-
-[![Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/pavand2006/FairShare)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0D1117?style=for-the-badge&logo=render&logoColor=00D4FF)](https://fairshare-v11.onrender.com)
+[![Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-35151D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavand2006/FairShare)
 
 ---
 
-## `04. OTHER ENGINEERING BUILDS`
+## `04 // ENGINEERING INTERESTS`
 
-| Project | Description | Domain |
-|:---|:---|:---|
-| [CrowdSense](https://github.com/pavand2006/CrowdSense) | Campus crowd monitoring and visualization | Web / Maps |
-| [SkillConnect](https://github.com/pavand2006/SkillConnect) | Community-driven skill exchange platform | Full Stack |
-| [BlockMind-Front](https://github.com/pavand2006/BlockMind-Front) | Frontend development | TypeScript |
-| [Solidity](https://github.com/pavand2006/solidity-) | Smart contract development fundamentals | Web3 |
-
----
-
-## `05. GITHUB TELEMETRY`
-
-**DEVELOPER STATISTICS**
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pavand2006&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
-**LANGUAGE DISTRIBUTION**
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavand2006&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
-
-**CONTRIBUTION ACTIVITY**
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=pavand2006&theme=github-compact&hide_border=true&color=00D4FF&line=00D4FF&point=FFFFFF)
-
-**CONTRIBUTION STREAK**
-
-![GitHub Streak](https://streak-stats.demolab.com?user=pavand2006&theme=github-dark-blue&hide_border=true)
+| DOMAIN | CURRENT DIRECTION |
+|:---|:---|
+| Backend Engineering | REST APIs, Spring Boot, authentication |
+| Computer Science | Data Structures & Algorithms using Java |
+| System Design | Scalable and distributed architectures |
+| Machine Learning | Predictive analytics and explainable AI |
+| Cloud & DevOps | Docker, deployment and infrastructure |
 
 ---
 
-## `06. CURRENT MISSION`
+## `05 // GITHUB INTELLIGENCE`
 
-```yaml
-learning:
-  - Data Structures and Algorithms with Java
-  - Backend Architecture
-  - System Design
-  - Distributed Systems
-  - Cloud Infrastructure
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pavand2006&show_icons=true&theme=transparent&hide_border=true&title_color=E06B70&icon_color=E06B70&text_color=B9C1CC)
 
-building:
-  - Production-oriented backend applications
-  - Intelligent machine learning systems
-  - Secure and reliable software platforms
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavand2006&layout=compact&theme=transparent&hide_border=true&title_color=E06B70&text_color=B9C1CC)
 
-long_term_direction:
-  - Advanced software engineering
-  - Scalable distributed architecture
-  - Intelligent engineering applications
-
-status: ALWAYS_BUILDING
-```
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=pavand2006&bg_color=0D1117&color=C9D1D9&line=E06B70&point=FFFFFF&area=true&hide_border=true)
 
 ---
 
-## `07. ESTABLISH CONNECTION`
+## `06 // NEXT OBJECTIVES`
 
-Interested in engineering, technology, collaborative projects, or exchanging ideas?
-
-I'm always open to connecting with developers, exploring interesting problems, and building meaningful things together.
-
-[![GitHub](https://img.shields.io/badge/EXPLORE_MY_WORK-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF)](https://github.com/pavand2006)
-
-[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF)](https://www.linkedin.com/in/pavan-d-231bb230a)
+- [ ] Strengthen Data Structures & Algorithms using Java.
+- [ ] Deepen knowledge of backend architecture and system design.
+- [ ] Explore distributed systems and cloud-native applications.
+- [ ] Build more reliable, production-oriented software.
+- [ ] Explore advanced machine learning applications.
+- [ ] Contribute to meaningful engineering projects.
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0B1F3A,100:050816&height=130&section=footer)
+## `07 // ESTABLISH CONNECTION`
 
-**`CURIOSITY → KNOWLEDGE → ENGINEERING → INNOVATION`**
+Interested in collaborating, discussing engineering problems or building something meaningful?
 
-*Thanks for visiting my digital workspace.*
+[![GitHub](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavand2006)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-101820?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/pavan-d-231bb230a)
+
+> *"The mission doesn't end when the system works. It ends when the system works exceptionally well."*
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:101820,50:35151D,100:080B12)
+
